@@ -6,13 +6,13 @@
 
 ### `// HI`
 
-I'm in Canada, and I learn software development by building my own projects in my spare time. UI is what I love most and my creative outlet, and I'm heading toward cybersecurity. I'm also learning to integrate and orchestrate AI agents in my workflow, directing them for builds, reviews and releases while I learn the code underneath. **Open to work.**
+I'm in Canada, coming from an IT background and now moving into programming and cybersecurity, learning by building my own projects. UI is what I love most and my creative outlet. Building on that IT foundation, I'm also learning to integrate and orchestrate AI agents in my workflow, directing them for builds, reviews and releases while I learn the code underneath. **Open to work.**
 
 ### `// PROJECTS`
 
 - **[OniDroid](https://github.com/Oni3xe/OniDroid)**: the Oni Android suite, a set of privacy-first, offline apps that share one cyberpunk HUD look, from a calculator and keyboard to a file manager and workout tracker. It's where I design that UI and learn by building.
 - **[ChromeKit](https://github.com/Oni3xe/ChromeKit)**: the shared UI kit behind the Oni apps: design tokens, colour themes, fonts and HUD components. MIT licensed.
-- **Self-hosting & homelab**: I run my own self-hosted home server, and I'm planning a Raspberry Pi 5 storage and backup box for backups, media, DNS and a reverse proxy.
+- **Self-hosting & homelab**: I run a small homelab across a few machines. Self-hosted services: AdGuard Home (DNS), Caddy (reverse proxy), Open WebUI and Ollama (local AI), Syncthing (file and photo sync), Samba (file shares), qBittorrent, Tailscale (remote access), Sunshine (game streaming), restic (backups).
 
 ### `// STACK`
 
