@@ -17,12 +17,7 @@ I also run a self-hosted homelab server, where I practise Linux and ops.
 
 ### `// STACK`
 
-![Kotlin](https://img.shields.io/badge/Kotlin-0D0506?style=flat-square&logo=kotlin&logoColor=FF646D&labelColor=0D0506&color=0D0506)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-0D0506?style=flat-square&logo=jetpackcompose&logoColor=66D1D9&labelColor=0D0506&color=0D0506)
-![Android](https://img.shields.io/badge/Android-0D0506?style=flat-square&logo=android&logoColor=4CD97B&labelColor=0D0506&color=0D0506)
-![Gradle](https://img.shields.io/badge/Gradle-0D0506?style=flat-square&logo=gradle&logoColor=FF646D&labelColor=0D0506&color=0D0506)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D0506?style=flat-square&logo=githubactions&logoColor=66D1D9&labelColor=0D0506&color=0D0506)
-![Linux](https://img.shields.io/badge/Linux-0D0506?style=flat-square&logo=linux&logoColor=FFC94D&labelColor=0D0506&color=0D0506)
+![Kotlin](https://img.shields.io/badge/Kotlin-0D0506?style=flat-square&logo=kotlin&logoColor=FF646D&labelColor=0D0506&color=0D0506) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-0D0506?style=flat-square&logo=jetpackcompose&logoColor=66D1D9&labelColor=0D0506&color=0D0506) ![Android](https://img.shields.io/badge/Android-0D0506?style=flat-square&logo=android&logoColor=4CD97B&labelColor=0D0506&color=0D0506) ![Gradle](https://img.shields.io/badge/Gradle-0D0506?style=flat-square&logo=gradle&logoColor=FF646D&labelColor=0D0506&color=0D0506) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D0506?style=flat-square&logo=githubactions&logoColor=66D1D9&labelColor=0D0506&color=0D0506) ![Linux](https://img.shields.io/badge/Linux-0D0506?style=flat-square&logo=linux&logoColor=FFC94D&labelColor=0D0506&color=0D0506)
 
 ### `// CONTACT`
 
